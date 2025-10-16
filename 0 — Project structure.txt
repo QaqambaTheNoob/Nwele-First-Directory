@@ -1,0 +1,24 @@
+nwele-online/
+├─ public/
+│  └─ index.html
+├─ src/
+│  ├─ main.jsx
+│  ├─ App.jsx
+│  ├─ lib/
+│  │  └─ supabase.js
+│  ├─ pages/
+│  │  ├─ Home.jsx
+│  │  ├─ Register.jsx
+│  │  ├─ Directory.jsx
+│  │  ├─ Profile.jsx
+│  │  └─ Dashboard.jsx
+│  ├─ components/
+│  │  ├─ Nav.jsx
+│  │  ├─ BusinessCard.jsx
+│  │  └─ ReviewForm.jsx
+│  └─ index.css
+├─ tailwind.config.cjs
+├─ postcss.config.cjs
+├─ package.json
+├─ README.md
+└─ supabase_schema.sql
